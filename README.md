@@ -23,7 +23,7 @@ Scored work from [DataDriven](https://datadriven.io/u/rural_beetle_6089), commit
 | [The Ones Nobody Calls](./practice/sql/the-ones-nobody-calls) | SQL | Medium | 2026-10-04 |
 | [Hands Apart](./practice/python/hands-apart) | Python | Easy | 2026-09-28 |
 | [Disabled Feature Flags](./practice/sql/disabled-feature-flags) | SQL | Easy | 2026-09-28 |
-| [The Pay Ladder](./practice/python/the-pay-ladder) | Python | Medium | 2026-09-27 |
+| [The Pay Ladder](./practice/python/the-pay-ladder) | Python | Hard | 2026-09-27 |
 | [The Date Sorter](./practice/python/the-date-sorter) | Python | Medium | 2026-09-25 |
 | [Daily Error Count Change](./practice/sql/daily-error-count-change) | SQL | Medium | 2026-09-22 |
 | [The Word Census](./practice/python/the-word-census) | Python | Easy | 2026-09-22 |
