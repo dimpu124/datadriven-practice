@@ -31,7 +31,7 @@ Scored work from [DataDriven](https://datadriven.io/u/rural_beetle_6089), commit
 | [Most Recent Token Usage](./practice/sql/most-recent-token-usage) | SQL | Easy | 2026-09-21 |
 | [The Opening Run](./practice/sql/the-opening-run) | SQL | Easy | 2026-09-21 |
 | [Retried Failed API Calls](./practice/sql/retried-failed-api-calls) | SQL | Medium | 2026-09-21 |
-| [The Loudest Neighbor](./practice/sql/the-loudest-neighbor) | SQL | Hard | 2026-09-18 |
+| [The Loudest Neighbor](./practice/sql/the-loudest-neighbor) | SQL | Easy | 2026-09-18 |
 | [The Traffic Director](./practice/python/the-traffic-director) | Python | Easy | 2026-09-18 |
 | [The Window Cleaner](./practice/python/the-window-cleaner) | Python | Medium | 2026-09-11 |
 | [The Person They Were Then](./practice/data_modeling/the-person-they-were-then) | Data Modeling | Medium | 2026-09-01 |
