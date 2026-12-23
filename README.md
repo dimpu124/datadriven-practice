@@ -24,7 +24,7 @@ Scored work from [DataDriven](https://datadriven.io/u/rural_beetle_6089), commit
 | [Hands Apart](./practice/python/hands-apart) | Python | Easy | 2026-09-28 |
 | [Dead Switches](./practice/sql/dead-switches) | SQL | Easy | 2026-09-28 |
 | [The Pay Ladder](./practice/python/the-pay-ladder) | Python | Hard | 2026-09-27 |
-| [The Date Sorter](./practice/python/the-date-sorter) | Python | Medium | 2026-09-25 |
+| [Days Out of Place](./practice/python/days-out-of-place) | Python | Medium | 2026-09-25 |
 | [Fresh Trouble](./practice/sql/fresh-trouble) | SQL | Medium | 2026-09-22 |
 | [The Word Census](./practice/python/the-word-census) | Python | Medium | 2026-09-22 |
 | [Into One Stream](./practice/python/into-one-stream) | Python | Easy | 2026-09-21 |
