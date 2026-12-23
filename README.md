@@ -30,7 +30,7 @@ Scored work from [DataDriven](https://datadriven.io/u/rural_beetle_6089), commit
 | [Into One Stream](./practice/python/into-one-stream) | Python | Easy | 2026-09-21 |
 | [Most Recent Token Usage](./practice/sql/most-recent-token-usage) | SQL | Easy | 2026-09-21 |
 | [The Opening Run](./practice/sql/the-opening-run) | SQL | Easy | 2026-09-21 |
-| [Retried Failed API Calls](./practice/sql/retried-failed-api-calls) | SQL | Hard | 2026-09-21 |
+| [Give It a Minute](./practice/sql/give-it-a-minute) | SQL | Hard | 2026-09-21 |
 | [The Loudest Neighbor](./practice/sql/the-loudest-neighbor) | SQL | Easy | 2026-09-18 |
 | [The Traffic Director](./practice/python/the-traffic-director) | Python | Easy | 2026-09-18 |
 | [No Familiar Faces](./practice/python/no-familiar-faces) | Python | Medium | 2026-09-11 |
