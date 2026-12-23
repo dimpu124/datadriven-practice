@@ -9,7 +9,7 @@ Scored work from [DataDriven](https://datadriven.io/u/rural_beetle_6089), commit
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
 | [The Blind Spot](./practice/sql/the-blind-spot) | SQL | Hard | 2026-10-12 |
-| [The Row Count Surprise](./practice/sql/the-row-count-surprise) | SQL | Easy | 2026-10-12 |
+| [The Unmatched](./practice/sql/the-unmatched) | SQL | Easy | 2026-10-12 |
 | [Shifting Clouds](./practice/sql/shifting-clouds) | SQL | Medium | 2026-10-12 |
 | [Slow to Answer](./practice/sql/slow-to-answer) | SQL | Medium | 2026-10-10 |
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-10-10 |
