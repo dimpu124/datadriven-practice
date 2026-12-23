@@ -15,7 +15,7 @@ Scored work from [DataDriven](https://datadriven.io/u/rural_beetle_6089), commit
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-10-10 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-10-10 |
 | [Round and Round They Go](./practice/python/round-and-round-they-go) | Python | Medium | 2026-10-10 |
-| [The Mirror Index](./practice/python/the-mirror-index) | Python | Medium | 2026-10-10 |
+| [The Other Way Around](./practice/python/the-other-way-around) | Python | Medium | 2026-10-10 |
 | [The Loudest Hour](./practice/python/the-loudest-hour) | Python | Easy | 2026-10-10 |
 | [Until Further Notice](./practice/python/until-further-notice) | Python | Easy | 2026-10-10 |
 | [The Long Run](./practice/python/the-long-run) | Python | Medium | 2026-10-10 |
