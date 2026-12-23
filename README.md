@@ -22,7 +22,7 @@ Scored work from [DataDriven](https://datadriven.io/u/rural_beetle_6089), commit
 | [A Good Run](./practice/python/a-good-run) | Python | Medium | 2026-10-10 |
 | [The Ones Nobody Calls](./practice/sql/the-ones-nobody-calls) | SQL | Hard | 2026-10-04 |
 | [Hands Apart](./practice/python/hands-apart) | Python | Easy | 2026-09-28 |
-| [Disabled Feature Flags](./practice/sql/disabled-feature-flags) | SQL | Easy | 2026-09-28 |
+| [Dead Switches](./practice/sql/dead-switches) | SQL | Easy | 2026-09-28 |
 | [The Pay Ladder](./practice/python/the-pay-ladder) | Python | Hard | 2026-09-27 |
 | [The Date Sorter](./practice/python/the-date-sorter) | Python | Medium | 2026-09-25 |
 | [Fresh Trouble](./practice/sql/fresh-trouble) | SQL | Medium | 2026-09-22 |
