@@ -26,7 +26,7 @@ Scored work from [DataDriven](https://datadriven.io/u/rural_beetle_6089), commit
 | [The Pay Ladder](./practice/python/the-pay-ladder) | Python | Hard | 2026-09-27 |
 | [Days Out of Place](./practice/python/days-out-of-place) | Python | Medium | 2026-09-25 |
 | [Fresh Trouble](./practice/sql/fresh-trouble) | SQL | Medium | 2026-09-22 |
-| [The Word Census](./practice/python/the-word-census) | Python | Medium | 2026-09-22 |
+| [Worth Repeating](./practice/python/worth-repeating) | Python | Medium | 2026-09-22 |
 | [Some Came Alone](./practice/python/some-came-alone) | Python | Easy | 2026-09-21 |
 | [Last Key Standing](./practice/sql/last-key-standing) | SQL | Easy | 2026-09-21 |
 | [The Opening Run](./practice/sql/the-opening-run) | SQL | Easy | 2026-09-21 |
